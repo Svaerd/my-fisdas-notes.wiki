@@ -50,13 +50,13 @@ $\overline{v_0}$ = Kecepatan awal ($m/s$)
 
 ### Gerak Jatuh Bebas
 
-satu-satunya perbedaan adalah percepatan yang dialami (yg dipake dirumus),
+satu-satunya perbedaan antara Gerak Lurus dan Gerak Jatuh adalah percepatan yang dialami (yg dipake dirumus),
 nilainya tetep karena menggunakan gravitasi. Dengan nilai gravitasi,
 
-$g = 10 m/s^2$ atau $g = 9.8 m/s^2$ 
+$g = 10 m/s^2$ atau $g = 9.8 m/s^2$
 
-nilai yg digunakan tergantung keterangan pada soal.
-Kalau gk, idk, use 10 I guess 🤷‍♂
+nilai gravitasi yg digunakan tergantung keterangan pada soal.
+Kalau gak ada di soal, idk, use 10 I guess 🤷‍♂
 
 ### GLBTB
 
@@ -76,12 +76,11 @@ Kecepatan pada sumbu x ($v_x$) bersifat ==konstan==, sementara $v_y$ memiliki si
 
 ### Gerak Melingkar
 
-
 $$
 T = \frac{t}{n}
 $$
 
-$T =$ Periode $(s)$ 
+$T =$ Periode $(s)$
 
 $t =$ durasi berputar $(s)$
 
@@ -93,12 +92,12 @@ $$
 
 $f =$ frekuensi ($Hz$)
 
-1 putaran = 
+1 putaran =
 $2\pi . rad$ (radian)
 
 1 rpm (rotasi per menit) = $\pi / 15$.
 
-#### Kecepatan dan Percepatan Gerak Melingkar 
+#### Kecepatan dan Percepatan Gerak Melingkar
 
 Untuk menghitung kecepatan sudut atau omega ($\omega$), kita bisa menggunakan persamaan berikut ini:
 
@@ -141,16 +140,19 @@ $$
 $\Sigma F_s =$ Resultan/Total Gaya Sentripetal ($N$)
 
 ## Dinamika (Gerak + Penyebabnya)
+
 ### Hukum Newton
+
 I.
 II.
 III.
 
 ### Gaya
+
 #### Gaya Gravitasi + Berat
 
 $$
-\overline{w} = m.\overline{g} 
+\overline{w} = m.\overline{g}
 $$
 
 $\overline{w} =$ berat ($N$)
@@ -170,4 +172,5 @@ $F =$ gaya vertikal, keatas (+), kebawah (-)
 #### Gaya Pegas
 
 #### Gaya Apung
-***
+
+---
