@@ -4,22 +4,28 @@
 
 ### GLB
 
-Gerak Lurus Beraturan. ==Kecepatan== ($\overline{v}$) pada GLB bersifat ==konstan==.
+Gerak Lurus Beraturan. Kecepatan ($\overline{v}$) pada GLB bersifat **konstan**.
 
 $$
 v = s/t
 $$
+
 <div style="text-align: center"> atau </div>
+
 $$
 v = \frac{x-x_0}{t-t_0}
 $$
+
 $v =$ kecepatan $(m/s)$
+
 $(x-x_0) = s =$ perpindahan $(m)$
+
 $t =$ waktu $(s)$
 
 ### GLBB
 
 Gerak Lurus Berubah Beraturan. ==Pembeda== paling utama antara GLB dan GLBB adalah adanya percepatan ($\overline{a}$) yang menyebabkan nilai ==kecepatan== ($\overline{v}$) ==tidak lagi konstan==. Untuk menghitung percepatan kita bisa menggunakan persamaan berikut:
+
 $$
 \overline{a} = \frac{\Delta \overline{v}}{\Delta t}
 $$
@@ -29,13 +35,17 @@ Selain itu, terdapat juga 3 persamaan utama pada GLBB:
 $$
 \overline{v} = \overline{v_0} + a . t
 $$
+
 $$
 s = \overline{v_0}.t + \frac{1}{2}.a.t^2
 $$
+
 $$
 \overline{v}^2 = \overline{v_0}^2 + 2a.s
 $$
+
 $\overline{a}$ = percepatan ($m/s^2$)
+
 $\overline{v_0}$ = Kecepatan awal ($m/s$)
 
 ### Gerak Jatuh Bebas
@@ -70,31 +80,44 @@ Kecepatan pada sumbu x ($v_x$) bersifat ==konstan==, sementara $v_y$ memiliki si
 $$
 T = \frac{t}{n}
 $$
+
 $T =$ Periode $(s)$ 
+
 $t =$ durasi berputar $(s)$
+
 $n =$ banyak putaran
 
 $$
 f = \frac{n}{T}
 $$
+
 $f =$ frekuensi ($Hz$)
-1 putaran = $2 \pi . rad$ (radian)  
+
+1 putaran = 
+$2\pi . rad$ (radian)
+
 1 rpm (rotasi per menit) = $\pi / 15$.
 
 #### Kecepatan dan Percepatan Gerak Melingkar 
 
 Untuk menghitung kecepatan sudut atau omega ($\omega$), kita bisa menggunakan persamaan berikut ini:
+
 $$
 \omega = \frac{v}{r}
 $$
+
 $\omega =$ kecepatan sudut ($rad/s$)
+
 $v =$ Kecepatan linear ($m/s$)
+
 $r =$ Jari" lintasan ($m$)
 
 $$
 \omega = 2\pi . f
 $$
+
 <div style="text-align: center"> atau </div>
+
 $$
 \omega = \frac{2\pi}{T}
 $$
@@ -104,15 +127,17 @@ Percepatan sentripetal atau percepatan sudut dapat dihitung dengan
 $$
 a_s = \frac{v^2}{r}
 $$
+
 $a_s =$ Percepatan sentripetal ($m/s^2$)
 
 Percepatan sentripetal ($a_s$) menyebabkan timbulnya gaya sentripetal ($F_s$) yang juga mengarah ke pusat titik lintasan. Gaya sentripetal harus ada agar objek tetap bergerak dalam lintasannya ([lingkaran](https://www.studiobelajar.com/persamaan-lingkaran/)).
 
-![[Pasted image 20250929223845.png]]
+<img width="220" height="220" alt="Pasted image 20250929223845" src="https://github.com/user-attachments/assets/4fe98f0e-b68a-4a49-8a68-811f01aeacf3" />
 
 $$
 \Sigma F_s = m \cdot a_s = m \cdot \omega^2 \cdot r = m \frac{v^2}{r}
 $$
+
 $\Sigma F_s =$ Resultan/Total Gaya Sentripetal ($N$)
 
 ## Dinamika (Gerak + Penyebabnya)
@@ -127,7 +152,9 @@ III.
 $$
 \overline{w} = m.\overline{g} 
 $$
+
 $\overline{w} =$ berat ($N$)
+
 $m =$ massa ($kg$)
 
 #### Gaya Gesek
@@ -143,3 +170,4 @@ $F =$ gaya vertikal, keatas (+), kebawah (-)
 #### Gaya Pegas
 
 #### Gaya Apung
+***
