@@ -10,7 +10,7 @@ $$
 v = s/t
 $$
 
-<div style="text-align: center"> atau </div>
+<p align= "center"> atau </p>
 
 $$
 v = \frac{x-x_0}{t-t_0}
@@ -115,7 +115,7 @@ $$
 \omega = 2\pi . f
 $$
 
-<div style="text-align: center"> atau </div>
+<p align= "center"> atau </p>
 
 $$
 \omega = \frac{2\pi}{T}
@@ -131,7 +131,10 @@ $a_s =$ Percepatan sentripetal ($m/s^2$)
 
 Percepatan sentripetal ($a_s$) menyebabkan timbulnya gaya sentripetal ($F_s$) yang juga mengarah ke pusat titik lintasan. Gaya sentripetal harus ada agar objek tetap bergerak dalam lintasannya ([lingkaran](https://www.studiobelajar.com/persamaan-lingkaran/)).
 
-<img width="220" height="220" alt="Pasted image 20250929223845" src="https://github.com/user-attachments/assets/4fe98f0e-b68a-4a49-8a68-811f01aeacf3" />
+<div align="center">
+<img align="center" width="220" height="220" alt="Pasted image 20250929223845" src="https://github.com/user-attachments/assets/4fe98f0e-b68a-4a49-8a68-811f01aeacf3" />
+</div>
+<br>
 
 $$
 \Sigma F_s = m \cdot a_s = m \cdot \omega^2 \cdot r = m \frac{v^2}{r}
