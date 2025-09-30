@@ -4,7 +4,7 @@
 
 ### GLB
 
-Gerak Lurus Beraturan. Kecepatan ($\overline{v}$) pada GLB bersifat **konstan**.
+Gerak Lurus Beraturan. <mark>Kecepatan</mark> ($\overline{v}$) pada GLB bersifat <mark>konstan</mark>
 
 $$
 v = s/t
@@ -24,7 +24,7 @@ $t =$ waktu $(s)$
 
 ### GLBB
 
-Gerak Lurus Berubah Beraturan. ==Pembeda== paling utama antara GLB dan GLBB adalah adanya percepatan ($\overline{a}$) yang menyebabkan nilai ==kecepatan== ($\overline{v}$) ==tidak lagi konstan==. Untuk menghitung percepatan kita bisa menggunakan persamaan berikut:
+Gerak Lurus Berubah Beraturan. <mark>Pembeda</mark> paling utama antara GLB dan GLBB adalah adanya percepatan ($\overline{a}$) yang menyebabkan nilai <mark>kecepatan</mark> ($\overline{v}$) <mark>tidak lagi konstan</mark>. Untuk menghitung percepatan kita bisa menggunakan persamaan berikut:
 
 $$
 \overline{a} = \frac{\Delta \overline{v}}{\Delta t}
