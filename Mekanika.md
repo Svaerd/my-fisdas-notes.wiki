@@ -22,6 +22,8 @@ $(x-x_0) = s =$ perpindahan $(m)$
 
 $t =$ waktu $(s)$
 
+---
+
 ### GLBB
 
 Gerak Lurus Berubah Beraturan. <mark>Pembeda</mark> paling utama antara GLB dan GLBB adalah adanya percepatan ($\overline{a}$) yang menyebabkan nilai <mark>kecepatan</mark> ($\overline{v}$) <mark>tidak lagi konstan</mark>. Untuk menghitung percepatan kita bisa menggunakan persamaan berikut:
@@ -48,6 +50,8 @@ $\overline{a}$ = percepatan ($m/s^2$)
 
 $\overline{v_0}$ = Kecepatan awal ($m/s$)
 
+---
+
 ### Gerak Jatuh Bebas
 
 satu-satunya perbedaan antara Gerak Lurus dan Gerak Jatuh adalah percepatan yang dialami (yg dipake dirumus),
@@ -58,11 +62,15 @@ $g = 10 m/s^2$ atau $g = 9.8 m/s^2$
 nilai gravitasi yg digunakan tergantung keterangan pada soal.
 Kalau gak ada di soal, idk, use 10 I guess 🤷‍♂
 
+---
+
 ### GLBTB
 
 Gerak Lurus Berubah Tidak Beraturan.
 
 GLBTB sama dengan GLBB, hanya saja percepatannya dinyatakan dengan hasil integral.
+
+---
 
 ### Gerak Peluru (parabola)
 
@@ -72,7 +80,9 @@ $$
 \overline{v_0} = v_{ox} . cos\theta + v_{oy} . sin\theta
 $$
 
-Kecepatan pada sumbu x ($v_x$) bersifat ==konstan==, sementara $v_y$ memiliki sifat ==tidak konstan==, dengan menggunakan percepatan yang dipengaruhi oleh gravitasi.
+Kecepatan pada sumbu x ($v_x$) bersifat <mark>konstan</mark> sementara $v_y$ memiliki sifat <mark>tidak konstan</mark> dengan menggunakan percepatan yang dipengaruhi oleh gravitasi.
+
+---
 
 ### Gerak Melingkar
 
@@ -96,6 +106,8 @@ $f =$ frekuensi ($Hz$)
 $2\pi . rad$ (radian)
 
 1 rpm (rotasi per menit) = $\pi / 15$.
+
+---
 
 #### Kecepatan dan Percepatan Gerak Melingkar
 
@@ -162,7 +174,11 @@ $\overline{w} =$ berat ($N$)
 
 $m =$ massa ($kg$)
 
+---
+
 #### Gaya Gesek
+
+---
 
 #### Gaya Normal
 
@@ -170,9 +186,15 @@ $N = w - F$
 
 $F =$ gaya vertikal, keatas (+), kebawah (-)
 
+---
+
 #### Gaya Tegang Tali
 
+---
+
 #### Gaya Pegas
+
+---
 
 #### Gaya Apung
 
